@@ -2,6 +2,7 @@ import { Outlet, ScrollRestoration } from 'react-router'
 import { Toaster } from '@/components/ui/sonner'
 import { AuthBootstrap } from '@/components/auth/auth-bootstrap'
 import { NavigationProgress } from '@/components/navigation-progress'
+import { DemoBadge } from '@/demo/demo-badge'
 
 export function RootLayout() {
   return (
@@ -17,6 +18,7 @@ export function RootLayout() {
       />
       <Outlet />
       <Toaster duration={5000} />
+      {import.meta.env.VITE_DEMO === 'true' && <DemoBadge />}
     </>
   )
 }

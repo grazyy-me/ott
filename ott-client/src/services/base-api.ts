@@ -16,10 +16,11 @@ import { Mutex } from 'async-mutex'
 import type { RootState } from '@/app/store'
 import { API_URL } from '@/lib/config'
 import { loggedOut, setCredentials } from '@/features/auth/auth-actions'
+import { demoBaseQuery } from '@/demo/demo-api'
 
 const mutex = new Mutex()
 
-const rawBaseQuery = fetchBaseQuery({
+const httpBaseQuery = fetchBaseQuery({
   baseUrl: `${API_URL}/v1`,
   credentials: 'include', // sends the httpOnly refresh cookie
   prepareHeaders: (headers, { getState }) => {
@@ -28,6 +29,11 @@ const rawBaseQuery = fetchBaseQuery({
     return headers
   },
 })
+
+// Website-only demo (VITE_DEMO=true): answer in the browser instead of calling ott-server
+const rawBaseQuery: typeof httpBaseQuery = import.meta.env.VITE_DEMO === 'true'
+  ? (args) => demoBaseQuery(args)
+  : httpBaseQuery
 
 // A 401 from these endpoints means bad input (wrong password, expired link), not an expired access token
 const NO_REAUTH = [

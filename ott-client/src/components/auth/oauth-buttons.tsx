@@ -7,6 +7,8 @@ import { Button } from '@/components/ui/button'
  * sets the refresh cookie on the way back, then redirects to /oauth/success.
  */
 export function OAuthButtons({ disabled }: { disabled?: boolean }) {
+  // the demo has no server to redirect through
+  if (import.meta.env.VITE_DEMO === 'true') return null
   return (
     <>
       <div className='relative my-2'>

@@ -50,6 +50,12 @@ export function SignIn() {
               </AlertDescription>
             </Alert>
           )}
+          {import.meta.env.VITE_DEMO === 'true' && (
+            <p className='rounded-md bg-muted px-3 py-2 text-sm text-muted-foreground'>
+              This is a demo: any email and password signs you in, with a
+              yearly plan already active.
+            </p>
+          )}
           <UserAuthForm redirectTo={safeRedirect(redirect)} />
         </CardContent>
       </Card>

@@ -8,7 +8,7 @@ export function Logo({
 }: ImgHTMLAttributes<HTMLImageElement>) {
   return (
     <img
-      src='/images/logo.webp'
+      src={`${import.meta.env.BASE_URL}images/logo.webp`}
       alt=''
       width={291}
       height={160}

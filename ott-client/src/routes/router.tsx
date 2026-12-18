@@ -257,4 +257,4 @@ export const router = createBrowserRouter([
       { path: '*', element: <NotFoundError /> },
     ],
   },
-])
+], { basename: import.meta.env.BASE_URL.replace(/\/$/, '') || '/' })

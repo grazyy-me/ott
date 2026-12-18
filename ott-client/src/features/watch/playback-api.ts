@@ -132,6 +132,10 @@ export function useRemoveFromContinueWatching() {
 export function saveProgressOnExit(update: ProgressUpdate) {
   const token = (store.getState() as RootState).auth.accessToken
   if (!token) return
+  if (import.meta.env.VITE_DEMO === 'true') {
+    void store.dispatch(playbackApi.endpoints.saveProgress.initiate(update))
+    return
+  }
   void fetch(`${API_URL}/v1/me/progress`, {
     method: 'PUT',
     keepalive: true,

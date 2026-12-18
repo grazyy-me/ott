@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "format:check": "prettier --check .",
     "format": "prettier --write .",
-    "fonts:copy": "node scripts/copy-fonts.mjs"
+    "fonts:copy": "node scripts/copy-fonts.mjs",
+    "build:demo": "tsc -b && vite build --mode demo --base /ott/ --outDir ../docs --emptyOutDir && node scripts/pages-404.mjs ../docs"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",
