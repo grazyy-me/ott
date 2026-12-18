@@ -1,0 +1,1 @@
+var e=e=>{if(!e)return null;let t=Math.floor(e/60),n=e%60;return t?n?`${t}h ${n}m`:`${t}h`:`${n}m`},t=t=>t.type===`movie`?e(t.runtime):t.numberOfSeasons?`${t.numberOfSeasons} ${t.numberOfSeasons===1?`season`:`seasons`}`:null,n=e=>e?e.toFixed(1):null;export{t as n,n as r,e as t};

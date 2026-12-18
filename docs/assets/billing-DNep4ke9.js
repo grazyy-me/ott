@@ -1,0 +1,1 @@
+var e=e=>new Intl.NumberFormat(`en-IN`,{style:`currency`,currency:`INR`,maximumFractionDigits:e%100?2:0}).format(e/100);export{e as t};

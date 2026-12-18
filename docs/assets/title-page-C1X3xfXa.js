@@ -1,0 +1,1 @@
+import{tt as e}from"./index-BP8TwEEE.js";import{t}from"./title-detail-B9LMu7s_.js";import{t as n}from"./jsx-runtime-LKYXHABd.js";var r=n();function i(){let{slug:n=``}=e();return(0,r.jsx)(t,{slug:n,variant:`page`},n)}export{i as TitlePage};

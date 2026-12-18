@@ -1,0 +1,1 @@
+import{d as e,p as t}from"./form-CWKsfe20.js";var n=t().min(1,`Enter a password.`).min(8,`Use at least 8 characters.`).regex(/[a-zA-Z]/,`Include at least one letter.`).regex(/\d/,`Include at least one number.`),r=e({error:e=>e.input===``?`Enter your email.`:`Enter a valid email.`});export{n,r as t};

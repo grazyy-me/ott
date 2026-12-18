@@ -1,0 +1,1 @@
+import{t as e}from"./utils-E4RHSomB.js";import{t}from"./jsx-runtime-LKYXHABd.js";var n=t();function r({className:t,...r}){return(0,n.jsx)(`img`,{src:`/ott/images/logo.webp`,alt:``,width:291,height:160,decoding:`async`,draggable:!1,className:e(`h-8 w-auto shrink-0 select-none`,t),...r})}export{r as t};
